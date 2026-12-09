@@ -1,0 +1,122 @@
+{
+  "loja": {
+    "nome": "Andre's Veículos",
+    "cidade": "Araraquara",
+    "estado": "SP",
+    "observacao": "DADOS FICTÍCIOS PARA TESTE. Confirmar disponibilidade com um vendedor."
+  },
+  "atualizado_em": "2026-12-09T13:08:25.330-05:00",
+  "total_veiculos": 5,
+  "veiculos": [
+    {
+      "id": "AV-001",
+      "marca": "Honda",
+      "modelo": "HR-V",
+      "versao": "1.5 DI i-VTEC EX CVT",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2023,
+      "km": 24000,
+      "cor": "Prata",
+      "cambio": "Automático (CVT)",
+      "combustivel": "Flex",
+      "portas": 4,
+      "opcionais": [
+        "ar-condicionado",
+        "direção elétrica",
+        "vidros e travas elétricas",
+        "central multimídia",
+        "câmera de ré",
+        "piloto automático"
+      ],
+      "status": "reservado",
+      "observacoes": "Reservado para um cliente; pode liberar se a venda não fechar."
+    },
+    {
+      "id": "AV-002",
+      "marca": "Volkswagen",
+      "modelo": "Nivus",
+      "versao": "1.0 200 TSI Highline",
+      "ano_fabricacao": 2023,
+      "ano_modelo": 2023,
+      "km": 48000,
+      "cor": "Branco",
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "portas": 4,
+      "opcionais": [
+        "ar-condicionado",
+        "direção elétrica",
+        "vidros e travas elétricas",
+        "painel digital",
+        "central multimídia",
+        "sensor de estacionamento"
+      ],
+      "status": "disponivel"
+    },
+    {
+      "id": "AV-003",
+      "marca": "BYD",
+      "modelo": "Dolphin",
+      "versao": "GS 180 EV",
+      "ano_fabricacao": 2023,
+      "ano_modelo": 2024,
+      "km": 36500,
+      "cor": "Cinza",
+      "cambio": "Automático",
+      "combustivel": "Elétrico",
+      "portas": 4,
+      "opcionais": [
+        "ar-condicionado",
+        "direção elétrica",
+        "vidros e travas elétricas",
+        "teto solar panorâmico",
+        "carregador por indução",
+        "câmera 360°"
+      ],
+      "status": "disponivel",
+      "observacoes": "Autonomia aproximada de 290 km (ciclo PBEV)."
+    },
+    {
+      "id": "AV-004",
+      "marca": "Fiat",
+      "modelo": "Argo",
+      "versao": "1.0 Drive",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2023,
+      "km": 39000,
+      "cor": "Vermelho",
+      "cambio": "Manual",
+      "combustivel": "Flex",
+      "portas": 4,
+      "opcionais": [
+        "ar-condicionado",
+        "direção elétrica",
+        "vidros e travas elétricas",
+        "central multimídia"
+      ],
+      "status": "disponivel"
+    },
+    {
+      "id": "AV-005",
+      "marca": "Fiat",
+      "modelo": "Toro",
+      "versao": "2.0 Volcano Diesel 4x4",
+      "ano_fabricacao": 2022,
+      "ano_modelo": 2022,
+      "km": 67000,
+      "cor": "Cinza",
+      "cambio": "Automático",
+      "combustivel": "Diesel",
+      "portas": 4,
+      "opcionais": [
+        "ar-condicionado",
+        "direção elétrica",
+        "vidros e travas elétricas",
+        "bancos de couro",
+        "tração 4x4",
+        "câmera de ré"
+      ],
+      "status": "disponivel"
+    }
+  ]
+}
