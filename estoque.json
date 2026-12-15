@@ -5,8 +5,8 @@
     "estado": "SP"
   },
   "observacao": "Estoque sem preços e sem placa completa (só o final, por causa do rodízio): valores e condições são passados pelo consultor. A disponibilidade final é confirmada pelo consultor.",
-  "atualizado_em": "2026-12-14T16:16:21.376-03:00",
-  "total_veiculos": 28,
+  "atualizado_em": "2026-12-15T15:00:17.484-03:00",
+  "total_veiculos": 26,
   "veiculos": [
     {
       "marca": "Fiat",
@@ -90,17 +90,6 @@
     },
     {
       "marca": "Volkswagen",
-      "modelo_versao": "SAVEIRO CS TL MF",
-      "ano_fabricacao": 2025,
-      "ano_modelo": 2026,
-      "combustivel": "Flex",
-      "cor": "Branca",
-      "km": 18850,
-      "final_placa": "6",
-      "descricao": "Volkswagen SAVEIRO CS TL MF, 2025/2026, flex, branca, 18.850 km, placa final 6"
-    },
-    {
-      "marca": "Volkswagen",
       "modelo_versao": "TCROSS CL TSI 1.0",
       "ano_fabricacao": 2025,
       "ano_modelo": 2026,
@@ -131,17 +120,6 @@
       "km": 12000,
       "final_placa": "6",
       "descricao": "Volkswagen TERA HIGH 1.0 TSI, 2026/2026, flex, prata, 12.000 km, placa final 6"
-    },
-    {
-      "marca": "Volkswagen",
-      "modelo_versao": "UP TAKE MA",
-      "ano_fabricacao": 2015,
-      "ano_modelo": 2015,
-      "combustivel": "Flex",
-      "cor": "Prata",
-      "km": 116360,
-      "final_placa": "0",
-      "descricao": "Volkswagen UP TAKE MA, 2015/2015, flex, prata, 116.360 km, placa final 0"
     },
     {
       "marca": "Honda",
@@ -237,14 +215,14 @@
     },
     {
       "marca": "BYD",
-      "modelo_versao": "KING GS DM 1.5",
-      "ano_fabricacao": 2024,
-      "ano_modelo": 2025,
-      "combustivel": "Híbrido",
+      "modelo_versao": "DOLPHIN MINI GS 5EV",
+      "ano_fabricacao": 2025,
+      "ano_modelo": 2026,
+      "combustivel": "Elétrico",
       "cor": "Branca",
-      "km": 7500,
-      "final_placa": "5",
-      "descricao": "BYD KING GS DM 1.5, 2024/2025, híbrido, branca, 7.500 km, placa final 5"
+      "km": 15000,
+      "final_placa": "7",
+      "descricao": "BYD DOLPHIN MINI GS 5EV, 2025/2026, elétrico, branca, 15.000 km, placa final 7"
     },
     {
       "marca": "BYD",
