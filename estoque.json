@@ -5,7 +5,7 @@
     "estado": "SP"
   },
   "observacao": "Estoque sem preços e sem placa completa (só o final, por causa do rodízio): valores e condições são passados pelo consultor. A disponibilidade final é confirmada pelo consultor.",
-  "atualizado_em": "2026-12-15T15:00:17.484-03:00",
+  "atualizado_em": "2026-12-17T09:28:01.001-03:00",
   "total_veiculos": 26,
   "veiculos": [
     {
@@ -30,6 +30,17 @@
       "km": 92000,
       "final_placa": "0",
       "descricao": "Fiat TORO FREEDOM AT6, 2019/2020, flex, câmbio automático, branca, 92.000 km, placa final 0"
+    },
+    {
+      "marca": "Chevrolet",
+      "modelo_versao": "MONTANA LS 2 1.4 MT",
+      "ano_fabricacao": 2019,
+      "ano_modelo": 2029,
+      "combustivel": "Flex",
+      "cambio": "Manual",
+      "cor": "Branca",
+      "final_placa": "5",
+      "descricao": "Chevrolet MONTANA LS 2 1.4 MT, 2019/2029, flex, câmbio manual, branca, placa final 5"
     },
     {
       "marca": "Chevrolet",
@@ -223,17 +234,6 @@
       "km": 15000,
       "final_placa": "7",
       "descricao": "BYD DOLPHIN MINI GS 5EV, 2025/2026, elétrico, branca, 15.000 km, placa final 7"
-    },
-    {
-      "marca": "BYD",
-      "modelo_versao": "KING GS DM 1.5",
-      "ano_fabricacao": 2026,
-      "ano_modelo": 2027,
-      "combustivel": "Híbrido",
-      "cor": "Preta",
-      "km": 3280,
-      "final_placa": "9",
-      "descricao": "BYD KING GS DM 1.5, 2026/2027, híbrido, preta, 3.280 km, placa final 9"
     },
     {
       "marca": "BYD",
