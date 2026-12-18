@@ -5,7 +5,7 @@
     "estado": "SP"
   },
   "observacao": "Estoque sem preços e sem placa completa (só o final, por causa do rodízio): valores e condições são passados pelo consultor. A disponibilidade final é confirmada pelo consultor.",
-  "atualizado_em": "2026-12-17T13:28:01.279-03:00",
+  "atualizado_em": "2026-12-18T10:58:01.320-03:00",
   "total_veiculos": 26,
   "veiculos": [
     {
@@ -41,6 +41,18 @@
       "cor": "Branca",
       "final_placa": "5",
       "descricao": "Chevrolet MONTANA LS 2 1.4 MT, 2019/2020, flex, câmbio manual, branca, placa final 5"
+    },
+    {
+      "marca": "Chevrolet",
+      "modelo_versao": "ONIX 1.0 T AT RS",
+      "ano_fabricacao": 2023,
+      "ano_modelo": 2024,
+      "combustivel": "Flex",
+      "cambio": "Automático",
+      "cor": "Branca",
+      "km": 30500,
+      "final_placa": "7",
+      "descricao": "Chevrolet ONIX 1.0 T AT RS, 2023/2024, flex, câmbio automático, branca, 30.500 km, placa final 7"
     },
     {
       "marca": "Chevrolet",
@@ -212,17 +224,6 @@
       "km": 29700,
       "final_placa": "6",
       "descricao": "Toyota COROLLA XEI 2.0, 2025/2025, flex, preta, 29.700 km, placa final 6"
-    },
-    {
-      "marca": "BYD",
-      "modelo_versao": "DOLPHIN MINI GS 5EV",
-      "ano_fabricacao": 2026,
-      "ano_modelo": 2027,
-      "combustivel": "Elétrico",
-      "cor": "Azul",
-      "km": 4755,
-      "final_placa": "0",
-      "descricao": "BYD DOLPHIN MINI GS 5EV, 2026/2027, elétrico, azul, 4.755 km, placa final 0"
     },
     {
       "marca": "BYD",
