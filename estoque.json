@@ -5,7 +5,7 @@
     "estado": "SP"
   },
   "observacao": "Estoque sem preços e sem placa completa (só o final, por causa do rodízio): valores e condições são passados pelo consultor. A disponibilidade final é confirmada pelo consultor.",
-  "atualizado_em": "2026-12-19T14:58:01.284-03:00",
+  "atualizado_em": "2026-12-19T15:28:02.212-03:00",
   "total_veiculos": 26,
   "veiculos": [
     {
@@ -230,7 +230,9 @@
       "ano_modelo": 2025,
       "combustivel": "Híbrido",
       "cor": "Branca",
-      "descricao": "BYD SONG PRO GL DM, 2024/2025, híbrido, branca"
+      "km": 39000,
+      "final_placa": "6",
+      "descricao": "BYD SONG PRO GL DM, 2024/2025, híbrido, branca, 39.000 km, placa final 6"
     },
     {
       "marca": "BYD",
