@@ -5,8 +5,8 @@
     "estado": "SP"
   },
   "observacao": "Estoque sem preços e sem placa completa (só o final, por causa do rodízio): valores e condições são passados pelo consultor. A disponibilidade final é confirmada pelo consultor.",
-  "atualizado_em": "2026-12-19T08:58:00.883-03:00",
-  "total_veiculos": 27,
+  "atualizado_em": "2026-12-19T14:58:01.284-03:00",
+  "total_veiculos": 26,
   "veiculos": [
     {
       "marca": "Fiat",
@@ -65,17 +65,6 @@
       "km": 3900,
       "final_placa": "1",
       "descricao": "Chevrolet SONIC 1.0T AT PR, 2026/2027, flex, câmbio automático, prata, 3.900 km, placa final 1"
-    },
-    {
-      "marca": "Volkswagen",
-      "modelo_versao": "NIVUS HL TSI 1.0",
-      "ano_fabricacao": 2023,
-      "ano_modelo": 2023,
-      "combustivel": "Flex",
-      "cor": "Preta",
-      "km": 48225,
-      "final_placa": "1",
-      "descricao": "Volkswagen NIVUS HL TSI 1.0, 2023/2023, flex, preta, 48.225 km, placa final 1"
     },
     {
       "marca": "Volkswagen",
@@ -236,6 +225,15 @@
     },
     {
       "marca": "BYD",
+      "modelo_versao": "SONG PRO GL DM",
+      "ano_fabricacao": 2024,
+      "ano_modelo": 2025,
+      "combustivel": "Híbrido",
+      "cor": "Branca",
+      "descricao": "BYD SONG PRO GL DM, 2024/2025, híbrido, branca"
+    },
+    {
+      "marca": "BYD",
       "modelo_versao": "SONG PLUS GS DM",
       "ano_fabricacao": 2024,
       "ano_modelo": 2025,
@@ -244,17 +242,6 @@
       "km": 38187,
       "final_placa": "3",
       "descricao": "BYD SONG PLUS GS DM, 2024/2025, híbrido, cinza, 38.187 km, placa final 3"
-    },
-    {
-      "marca": "BYD",
-      "modelo_versao": "SONG PLUS GS DM",
-      "ano_fabricacao": 2025,
-      "ano_modelo": 2026,
-      "combustivel": "Híbrido",
-      "cor": "Cinza",
-      "km": 21471,
-      "final_placa": "6",
-      "descricao": "BYD SONG PLUS GS DM, 2025/2026, híbrido, cinza, 21.471 km, placa final 6"
     },
     {
       "marca": "Jeep",
